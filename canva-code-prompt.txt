@@ -1,0 +1,34 @@
+Készíts egy magyar nyelvű, reszponzív, többoldalas (kliensoldali navigációval) webhelyet a „Korty” nevű okoskulacs-termékkoncepcióról. Egyetemi koncepció, nem kész termék. Mobilra tervezz először (360 px), majd tablet és asztali nézet. Egyetlen kódbázis, külső szolgáltatás és adatgyűjtés nélkül.
+
+STÍLUS
+- Világos, tiszta, barátságos. Háttér #F3FAFF, vízszínek #DDF1FF és #8FD3E8, fő szín sötét kékeszöld #0F4C5C, kiemelés finom barack #FFB89B.
+- Manrope vagy hasonló, jól olvasható betű, alap 18 px, a főcím mobilon legalább 36 px.
+- Kerekített kártyák, gombok legalább 48 px magasak, látható fókuszkeret, kontrasztos szöveg, csökkentett mozgás tiszteletben tartása.
+- Ragadós fejléc: logó (vízcsepp ikon + „Korty”), menü, „Próbáld ki” gomb. 1024 px alatt hamburger menü, Escape bezárja, aktív menüpont jelölve. Lábléc: oldallinkek, „Források”, „Adatkezelés”, „AI-használat”, „Vissza a tetejére”.
+
+OLDALAK (menü sorrendben)
+1. Főoldal (/): főcím „Minden korty számít.”, rövid bevezető, nagy kulacs-illusztráció, három kártya (Emlékeztet – finom jelzés a rutinodhoz; Követhető – átlátható napló; Alakítható – saját célok), kompakt ivásnapló, „Próbáld ki” gomb a kulacsoldal naplójához.
+2. Miért fontos? (/hidratalas): illusztráció (nagy vízcsepp hullámzó vízzel, pohár, levelek, kis cseppek). Szakaszok:
+ - Mit csinál a víz a szervezetben: a szervezet alapanyaga; hőszabályozás (izzadás, vízvesztés); tápanyagok szállítása és kiválasztás; közérzet és koncentráció („egyes vizsgálatok szerint a kisebb vízhiány is ronthatja a figyelmet, egyénenként eltérő”).
+ - Nem csak a kulacsból jön a víz: italokból és ételekből áll össze; a szükséglet függ a testmérettől, hőmérséklettől, mozgástól, egészségi állapottól. NE írj konkrét napi mennyiséget.
+ - Mire figyelhetsz: szomjúság, vizelet színe (csak durva támpont), fáradtság/fejfájás (tartós esetben orvos).
+ - Miért segít a rendszeresség: látható napló és halk emlékeztető; a Korty nem orvosi eszköz.
+ - „Fontos” doboz: általános tájékoztatás, nem orvosi tanács; betegség vagy folyadékkorlátozás esetén az orvos útmutatását kövesd.
+ - Források: EFSA víz-ajánlás (2010), CDC/NHANES étrendi adatok.
+3. Okoskulacs (/okoskulacs): kulacs-illusztráció állítható vízszinttel. Az ivásnapló teljes változata (#ivasnaplo). Tervezett funkciók (jelezd, hogy tervezettek): ivási emlékeztető fényjelzés, fogyasztáskövetés, egyszerű napló, választható cél. Emlékeztető-előnézet gomb: a kulacs fénygyűrűje felvillan (engedélyt nem kér).
+4. Szokások és adatok (/adatok): szituációk (Munka, Tanulás, Utazás), kutatási nézet grafikon/táblázat kapcsolóval. Adat nincs, ezért üres állapot: „A kutatási adat feldolgozása még nem készült el.” Ne találj ki számot. Források listája CDC/NHANES hivatkozásokkal.
+5. Piackutatás (/piackutatas): célcsoportválasztó (egyetemista, irodai dolgozó, sportoló), kutatási kérdések kérdőív nélkül, összehasonlító táblázat HidrateSpark és WaterH okoskulacsokról gyártói forrással. Jelezd: csak gyártói állítások, árak változhatnak, ellenőrizve 2026-12-07.
+6. GYIK (/gyik): hat lenyitható kérdés (Accordion, billentyűzettel is), külön „AI-használat” és „Adatkezelés” blokk. Adatkezelés: a napló csak a böngésző memóriájában él, nem kerül mentésre.
+Ismeretlen útvonalra 404 oldal vissza a főoldalra gombbal. Minden oldalnak legyen egyedi címe.
+
+IVÁSNAPLÓ (egy közös állapot, a főoldal és a kulacsoldal ugyanazt használja)
+- Induláskor 0 ml és üres lista.
+- Gombok: +150 ml, +250 ml; egyéni mennyiség mező (vesszős tizedes is elfogadott).
+- Érvénytelen bevitelnél (üres, szöveg, 0, negatív, végtelen, 5000 ml fölött) magyar hibaüzenet, az összeg nem változik.
+- Opcionális cél (1–20000 ml). Cél nélkül csak az összeg látszik. Érvénytelen cél hibaüzenetet ad. Cél esetén haladáscsík százalékkal; 100% fölött a sáv telik, de a valós összeg látszik. NaN soha ne jelenjen meg.
+- Az összeg mindig a bejegyzésekből számolódik. Bejegyzés törlése és „Napló törlése” gomb.
+- A kulacs-illusztráció vízszintje követi az összeget: a víz és a hullám EGY csoportként mozogjon (egyetlen transform-átmenet), hogy a hullám ne ugorjon a víz előtt.
+
+TARTALMI SZABÁLYOK
+- Ne állíts ellenőrizetlen tényt, ne írj felfújt egészségügyi ígéretet, és ne írj kitalált statisztikát.
+- Mindenhol magyar szöveg, rövid mondatok.
